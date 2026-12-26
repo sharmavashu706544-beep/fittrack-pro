@@ -1,0 +1,1 @@
+console.log("FitTrack Pro setup successful!");
